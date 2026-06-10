@@ -18,3 +18,44 @@
   flex-wrap: wrap;
   gap: 20px;
 }
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 2px solid #05a8aa;
+  background-color: transparent;
+  color: #05a8aa;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filter-btn:hover {
+  background-color: #05a8aa;
+  color: white;
+}
+
+.search-bar {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-bar:focus {
+  border-color: #05a8aa;
+  box-shadow: 0 0 8px rgba(5, 168, 170, 0.2);
+}

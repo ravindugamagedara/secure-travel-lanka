@@ -1,43 +1,29 @@
-import React from 'react';
-import './DestinationCard.css'; 
+import React, { useState } from "react";
+import "./DestinationCard.css";
 
 function DestinationCard(props) {
+  const [isLiked, setIsLiked] = useState(false);
+
   return (
-
     <div className="card-container">
-      
-      
-      <span className = "card-tag">
+      <img src={props.image} alt={props.title} />
 
-        {props.category}
-    
-      </span>
+      <span className="card-tag">{props.category}</span>
 
-      
-      <h3 className="card-title">
-
-        {props.title}
-        
-      </h3>
-
-      
-      <p className="card-location">
-
-        📍 {props.location} 
-      </p>
-
-      
-      <p className="card-description">
-
-        {props.description}
-    
-      </p>
-      
-      
-      <button className="card-btn">
-        Explore More
+      <button
+        className={`like-btn ${isLiked ? "liked" : ""}`}
+        onClick={() => setIsLiked(!isLiked)}
+      >
+        {isLiked ? "❤️" : "🤍"}
       </button>
-      
+
+      <h3 className="card-title">{props.title}</h3>
+
+      <p className="card-location">📍 {props.location}</p>
+
+      <p className="card-description">{props.description}</p>
+
+      <button className="card-btn">Explore More</button>
     </div>
   );
 }
