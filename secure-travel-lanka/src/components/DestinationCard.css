@@ -70,3 +70,18 @@
 .card-btn:hover {
   background-color: #048c8e;
 }
+
+.view-details-btn {
+  display: inline-block;
+  margin-top: 15px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.view-details-btn:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
